@@ -10,6 +10,20 @@ int main(){
 
     bool isTrue = true; // boolean variable
 
-    std::string name = "vijay thalapathy"; // string variable
+    std::string name = "vijay "; // string variable
     
+std::cout<<"Myself "<<name<<"\n";
+std::cout<<"Interger: "<<x<<"\n";
+std::cout<<"Grade: "<<grade<<"\n";
+std::cout<<"PI: "<<pi<<"\n";
+std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n";
+
+
+
+
+
+
+
 }
+
+
