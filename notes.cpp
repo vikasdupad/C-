@@ -51,7 +51,44 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n";
     second::centuries<<" odi centuries, now he called as Hitman "<<std::boolalpha <<second::isCompleted<<"\n";
 
     std::cout<<"Name of the Batsman: "<<name<<",he pass fitness test in "<<score<<" grade,he completed "<<
-    centuries<<" odi centuries, now he called as Clutch god "<<std::boolalpha <<isCompleted;
+    centuries<<" odi centuries, now he called as Clutch god "<<std::boolalpha <<isCompleted<<"\n";
+
+    //typedef and using keyword;
+
+    typedef std::string text ;
+    typedef int num;
+    text name2 = "Raja";
+    num no = 33;
+    std::cout<<"My name "<<name2<<", roll no "<<no<<"\n";
+
+    using  nam = std::string ;
+    using num = int;
+     nam name3 = "Anil";
+    num  no2 = 45;
+
+    std::cout<<"My name "<<name3<<",roll no "<<no2<<"\n";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }
 
     
