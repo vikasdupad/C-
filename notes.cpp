@@ -83,7 +83,10 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
 
     double remainder = num2%2;
     cout<<"Addition 15 to num1; "<<num1<<"\n"<<"Subtraction of 10 to num2; "<<num2<<"\n"<<"Multiplication of 25 to num3; "<<num3<<"\n"
-    <<"Divide by 5 to num4; "<<num4<<"\n\n";
+    <<"Divide by 5 to num4; "<<num4<<"\n" <<"Remainder,when num2 divide by two; "<<remainder<<"\n";
+
+
+
 
 
 
