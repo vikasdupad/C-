@@ -17,7 +17,7 @@ namespace second{
     }
 
 int main(){
-    // {variable declaration}
+// {variable declaration}
     
     int x = 20; // integer variable
 
@@ -31,10 +31,10 @@ int main(){
 
 // output statements;
 std::cout<<"Myself "<<name1<<"\n";
-std::cout<<"Interger: "<<x<<"\n";
+std::cout<<"Integer: "<<x<<"\n";
 std::cout<<"Grade: "<<grade<<"\n";
 std::cout<<"PI: "<<pi<<"\n";
-std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n";
+std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
 
     using namespace first;
     using namespace second;
@@ -51,9 +51,9 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n";
     second::centuries<<" odi centuries, now he called as Hitman "<<std::boolalpha <<second::isCompleted<<"\n";
 
     std::cout<<"Name of the Batsman: "<<name<<",he pass fitness test in "<<score<<" grade,he completed "<<
-    centuries<<" odi centuries, now he called as Clutch god "<<std::boolalpha <<isCompleted<<"\n";
+    centuries<<" odi centuries, now he called as Clutch god "<<std::boolalpha <<isCompleted<<"\n\n";
 
-    //typedef and using keyword;
+//typedef and using keyword;
 
     typedef std::string text ;
     typedef int num;
@@ -66,7 +66,24 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n";
      nam name3 = "Anil";
     num  no2 = 45;
 
-    std::cout<<"My name "<<name3<<",roll no "<<no2<<"\n";
+    std::cout<<"My name "<<name3<<",roll no "<<no2<<"\n\n";
+
+// Arithmatic concepts;
+
+    using std::cout;
+    int num1 = 45;
+    int num2 = 33;
+    int num3 = 13;
+    int num4 = 17;
+
+    num1+=15;
+    num2-=10;
+    num3*=25;
+    num4/=5;
+
+    double remainder = num2%2;
+    cout<<"Addition 15 to num1; "<<num1<<"\n"<<"Subtraction of 10 to num2; "<<num2<<"\n"<<"Multiplication of 25 to num3; "<<num3<<"\n"
+    <<"Divide by 5 to num4; "<<num4<<"\n\n";
 
 
 
