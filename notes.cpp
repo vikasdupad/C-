@@ -85,6 +85,38 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
     cout<<"Addition 15 to num1; "<<num1<<"\n"<<"Subtraction of 10 to num2; "<<num2<<"\n"<<"Multiplication of 25 to num3; "<<num3<<"\n"
     <<"Divide by 5 to num4; "<<num4<<"\n" <<"Remainder,when num2 divide by two; "<<remainder<<"\n";
 
+// Type conversion;
+
+    using st = std::string;
+    
+
+   //(CONVERSION OF STRING TO NUMBER);
+   st phone_no = "49589384939";
+   st code = "4457.6";
+    
+   long long no1 = std::stoll(phone_no);
+   int co = std::stoi(code);
+   double a = std::stod(phone_no);
+   int b = std::stoi(code);
+   cout<<"phone number ;"<<no1<<"\n"<<"code ; "<<co<<"\n"<<"a ; "<<a<<"\n"<<"b ; "<<b<<"\n";
+
+   //(CONVERSION OF NUMBER TO STRING);
+    double y1 = 33.45;
+    st cost = std::to_string(y1);
+    int y2 = 45;
+    st cs = std::to_string(y2);
+
+    cout<<"Cost ; "<<cost<<"\n";    
+    cout<<"Cost ; "<<cs<<"\n";  
+    
+    //(CONVERSION OF NUMBER TO NUMBER);
+    int y3 = 45;
+    double y4 = 33.54;
+    int y5 = static_cast<int>(y4);
+    double y6 = static_cast<double>(y3);
+    cout<<"Int value of Y5; "<<y5<<"\n";
+    cout<<"Double value of Y6; "<<y6<<"\n\n";
+
 
 
 
