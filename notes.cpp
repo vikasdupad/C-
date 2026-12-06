@@ -118,11 +118,57 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
     cout<<"Double value of Y6; "<<y6<<"\n\n";
 
 // Input function;
-using std::cin;
-st name4;
 
-cout<<"Enter your name: ";
-cin>>name4;
+    using st = std::string;
+    using std::cin;
+    st name4,address4,phone_no1,ID,qualify,clg_add,ad;
+    int year;
+
+    cout<<"Enter your full name; ";
+    std::getline(cin>>std::ws,name4);
+    cout<<"Enter your address; ";
+    std::getline(cin>>std::ws,address4);
+    cout<<"Enter your phone number; ";
+    cin>>phone_no;
+    cout<<"Enter your Email ID; ";
+    cin>>ID;
+    cout<<"Enter your Qualification, completed year and address of colleg; ";
+    cin>>qualify>>year>>clg_add;
+
+    cout<<"\nHi "<<name4<<"\nyou completed "<<qualify<<" in "<<year<<" at "<<clg_add<<"\n"<<
+    "phone no; "<<phone_no1<<"\nEmail ID; "<<ID<<"\n\n";
+ 
+    cout<<"Enter your nearby landmark; ";
+    std::getline(cin>>std::ws,ad);
+    cout<<"Land mark; "<<ad;
+   
+// Mathematical simplifications;
+
+    int x2,y,z1,x1;
+    double result1,result2,result3,result4,result5,result6,result7,result8;
+
+    cout<<"Enter two numbers; ";
+    cin>>x>>y;
+    cout<<"Enter two values X1 and Z1; ";
+    cin>>x1>>y1;
+
+    result1 = std::max(x2,y);
+    result2 = std::min(x2,y);
+    result3 = pow(x2,y);
+    result4 = sqrt(y);
+    result5 = cbrt(y);
+    result6 = hypot(x2,y);
+    result7 = std::sin(x1);
+    result8 = std::cos(z1);
+
+
+    cout<<"Maximum value those numbers; "<<result1;
+    cout<<"\nMinimum value of those numbers; "<<result2 <<"\n"<<x<<"^"<<y<<" ; "<<result3 <<"\nSquare root of Y; "<<result4 <<
+    "\nCube root of Y; "<<result5 <<"\nHypotineous of the triangle with respect to side X2 and Y; "<<result6 <<"\nSin(x1); "<<result7
+    <<"\nCos(z1); "<<result8 <<"\n\n";
+
+
+
 
 
 
