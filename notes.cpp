@@ -167,6 +167,40 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
     "\nCube root of Y; "<<result5 <<"\nHypotineous of the triangle with respect to side X2 and Y; "<<result6 <<"\nSin(x1); "<<result7
     <<"\nCos(z1); "<<result8 <<"\n\n";
 
+// Switch statement;
+
+    int day;
+
+    cout<<"Enter a day(1-7); ";
+    cin>>day;
+
+    switch(day){
+        case 1:
+            cout<<"It's Sunday.";
+            break;
+        case 2:
+            cout<<"It's Monday.";
+            break;
+        case 3:
+            cout<<"It's Tuesday.";
+            break;
+        case 4:
+            cout<<"It's Wednesday.";
+            break;
+        case 5:
+            cout<<"It's Thursday.";
+            break;
+        case 6:
+            cout<<"It's Friday.";
+            break;
+        case 7:
+            cout<<"It's Saturday.";
+            break;
+        default:
+            cout<<"Invalid choice!.";
+            break;
+    }
+
 
 
 
