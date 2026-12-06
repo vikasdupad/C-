@@ -117,6 +117,12 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
     cout<<"Int value of Y5; "<<y5<<"\n";
     cout<<"Double value of Y6; "<<y6<<"\n\n";
 
+// Input function;
+using std::cin;
+st name4;
+
+cout<<"Enter your name: ";
+cin>>name4;
 
 
 
