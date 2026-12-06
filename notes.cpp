@@ -256,6 +256,29 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
         cout<<"Sorry,it's not a leap year.";
     }
 
+// Ternary operations;
+    //problem 1;
+    st choice;
+    
+    cout<<"Did you pass?(yes or no); ";
+    cin>>choice;
+    
+    choice == "yes" || choice == "YES"?         // condition? statement1 : statement2;
+    cout<<"Congratulation,you done a great job!":
+    cout<<"Sorry,you will try latter;";
+    //problem 2;
+    int n;
+    cout<<"Enter a number; ";
+    cin>>n;
+
+    n % 2 == 0?cout<<"This no is Even;\n":cout<<"This no is Odd;\n";
+    //problem 3;
+    int n1,n2;
+    cout<<"Enter two numbers; ";
+    cin>>n1>>n2;
+
+    n1>n2?cout<<n1<<" is largest number":cout<<n2<<" is tha largest number;";
+   
 
 
 
