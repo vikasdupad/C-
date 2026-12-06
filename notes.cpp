@@ -218,6 +218,18 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
         cout<<"You are eligible to vote";
     }
 
+    //problem2:
+    int marks;
+
+    cout<<"Enter your marks; ";
+    cin>>marks;
+
+    if(marks >= 85){
+        cout<<"Congratulations,you are distinctionally pass!";
+    }else if( marks > 35 && marks < 85){
+        cout<<"Congratulations,you are pass!";
+    }else{cout<<"Sorry,your are fail.";}
+
 
 
 
