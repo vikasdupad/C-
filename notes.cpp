@@ -230,6 +230,32 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
         cout<<"Congratulations,you are pass!";
     }else{cout<<"Sorry,your are fail.";}
 
+    //problem 3:
+    int a5,b5,c5;
+
+    cout<<"Enter three sides of triangle in cm; ";cin>>a5>>b5>>c5;
+
+    if(a5 == b5 && b5 == c5){
+        cout<<"It's a Equilateral triangle.";
+    }
+    else if(a5 == b5 || b5 == c5 || a5 == c5){
+        cout<<"It's a isosceles triangle";
+    }
+    else{
+        cout<<"It's a scalene triangle.";
+    }
+    
+     //problem 4;
+    int year2 ;
+
+    cout<<"Enter a year; ";cin>>year2;
+
+    if (year2 % 400 == 0 || (year2 % 100 != 0 && year2 % 4 == 0)){
+        cout<<"Yes it's a leap year.";
+    }else{
+        cout<<"Sorry,it's not a leap year.";
+    }
+
 
 
 
