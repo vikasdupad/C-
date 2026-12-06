@@ -201,6 +201,23 @@ std::cout<<"Are you pass: "<<std::boolalpha<<isTrue<<"\n\n";
             break;
     }
 
+// If statements;
+
+    int age;
+
+    cout<<"Enter your age; ";cin>>age;
+    
+    if(age < 18){
+        cout<<"You are minor.\nNot eligible to vote";
+        
+    }
+    else if (age <= 60){
+        cout<<"You are senior citizen.\nYou may get support from others.";
+    }
+    else{
+        cout<<"You are eligible to vote";
+    }
+
 
 
 
