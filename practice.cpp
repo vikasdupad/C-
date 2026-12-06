@@ -3,6 +3,7 @@
 int main(){
     using std::cout;
     using std::cin;
+//problem 1;    
     int number1,number2;
     char op;
     
@@ -32,4 +33,14 @@ int main(){
             cout<<"Invalid choice..!";
             break;
     }
+
+//problem 2;
+    
+    double x,y;
+    cout<<"\nEnter lenght and width of rectangle(in cm); ";
+    cin>>x>>y;
+    cout<<"Lenth ; "<<x<<" cm\nWidth ; "<<y<<" cm\nArea of the Rectangle; "<<x*y<<
+    " sq units.\nPerimeter of the Rectangle; "<<2*(x+y)<<" units.";    
+
+
 }
