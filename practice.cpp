@@ -56,5 +56,15 @@ int main(){
         std::cout << i << " ";
     }
     std::cout << "\n";
+    
+//problem 5;
+    int n = 10;
+    int total = 0;
+
+    for (int i = 1; i <= n; ++i) {
+        total += i;
+    }
+
+    std::cout << "Sum from 1 to " << n << " is " << total << "\n";
 
 }
