@@ -56,7 +56,7 @@ int main(){
         std::cout << i << " ";
     }
     std::cout << "\n";
-    
+
 //problem 5;
     int n = 10;
     int total = 0;
@@ -67,4 +67,10 @@ int main(){
 
     std::cout << "Sum from 1 to " << n << " is " << total << "\n";
 
+//problem 6;
+    std::vector<int> scores = {85, 90, 78, 92};
+
+    for (int score : scores) {
+        std::cout << score << "\n";
+    }
 }
