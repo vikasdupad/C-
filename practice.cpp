@@ -81,4 +81,15 @@ int main(){
     for (int i = 1; i <= n; ++i) {
         std::cout << "Step " << i << "\n";
     }
+//problem 8;
+    for (int i = 1; i <= 10; ++i) {
+        if (i == 4) {
+            continue; // Skip 4
+        }
+        if (i == 8) {
+            break;    // Stop completely at 8
+        }
+        std::cout << i << " ";
+    }
+    std::cout << "\n";
 }
