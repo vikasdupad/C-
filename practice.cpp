@@ -73,4 +73,12 @@ int main(){
     for (int score : scores) {
         std::cout << score << "\n";
     }
+
+//problem 7;
+    std::cout << "Enter how many times to print: ";
+    std::cin >> n;
+
+    for (int i = 1; i <= n; ++i) {
+        std::cout << "Step " << i << "\n";
+    }
 }
