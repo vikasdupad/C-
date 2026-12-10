@@ -42,5 +42,10 @@ int main(){
     cout<<"Lenth ; "<<x<<" cm\nWidth ; "<<y<<" cm\nArea of the Rectangle; "<<x*y<<
     " sq units.\nPerimeter of the Rectangle; "<<2*(x+y)<<" units.";    
 
+//problem 3;
+    for (int i = 1; i <= 5; ++i) {
+        std::cout << i << "\n";
+    
+}
 
 }
