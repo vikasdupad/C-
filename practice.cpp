@@ -47,5 +47,14 @@ int main(){
         std::cout << i << "\n";
     
 }
+//problem 4;
+    for (int i = 5; i >= 1; --i) {
+        std::cout << i << "\n";
+    }
+// Even numbers from 10 down to 2
+    for (int i = 10; i >= 2; i -= 2) {
+        std::cout << i << " ";
+    }
+    std::cout << "\n";
 
 }
